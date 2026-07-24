@@ -1,6 +1,8 @@
 # Pop!_OS Version History & GPU Support
 *Developed by System76 | Based on Ubuntu | Open Source*
 
+**!! OUT DATED DATA !! OLD, DON'T USE BLINDLY !!**
+
 ---
 
 ## 17.10 — October 27, 2017 *(Initial Release)*
@@ -109,7 +111,7 @@
 
 ---
 
-## 24.04 LTS — December 11, 2025 *(Current)*
+## 24.04 LTS — December 11, 2025
 - **Base:** Ubuntu 24.04 LTS
 - **Desktop:** COSMIC DE (standalone, Rust-based, Wayland-only)
 - **Kernel:** Linux 7.0.9
